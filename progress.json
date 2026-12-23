@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:45:39.102Z",
+  "generated_at": "2026-12-23T23:38:55.926Z",
   "items": {
     "problem:1228": {
       "kind": "problem",
@@ -1846,6 +1846,19 @@
       "last_pushed_at": "2026-12-05T14:45:38.289Z",
       "language": "python",
       "lines": 3
+    },
+    "problem:2129": {
+      "kind": "problem",
+      "id": "2129",
+      "title": "N-Grams with zip and Boundary Padding",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/2129",
+      "path": "problems/2129-n-grams-with-zip-and-boundary-padding",
+      "first_solved_at": "2026-12-23T23:38:54.535Z",
+      "last_pushed_at": "2026-12-23T23:38:54.535Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
